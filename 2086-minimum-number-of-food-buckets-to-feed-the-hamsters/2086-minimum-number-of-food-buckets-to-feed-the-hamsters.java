@@ -9,10 +9,8 @@ class Solution {
                     buckets++;
                     i += 2;
                 } else if (i - 1 >= 0 && hamsters.charAt(i - 1) == '.') {
-                    // Right side unavailable; fall back to left side
                     buckets++;
                 } else {
-                    // Surrounded by boundaries or other hamsters
                     return -1;
                 }
             }
